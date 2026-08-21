@@ -1,6 +1,8 @@
 # Ovation Reve E-3
 
 ## Software Versions
+[V1.3.03 - Ovation Reve E=3](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/aa7e901cf9e940f6487274c9069a7b3826254433/firmware/V1.3.03.zip)
+- Improved low-end dimming performance
 
 [V1.3.0 - Ovation Reve E-3](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/42bd5332d1d066994851a3fef31c50e9628e5552/firmware/V1.3.0_06-03-24.zip)
 - Improved low-end dimming performance
