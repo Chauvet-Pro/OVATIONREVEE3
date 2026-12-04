@@ -1,11 +1,19 @@
 # Ovation Reve E-3
 
 ## Software Versions
-[V1.3.03 - Ovation Reve E=3](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/aa7e901cf9e940f6487274c9069a7b3826254433/firmware/V1.3.03.zip)
+
+[V1.3.06 - Ovation Reve E-2](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/b8f2fa7b469424524910a10d89c66a64bf29f55e/firmware/V1.3.06.zip)
+- Delayed the SPI command timing to make it compatible with the display.
+- Added 1 min timeout for Focus Mode.
+- The fan mode will only switch after pressing the "Enter" button.
+
+[V1.3.03 - Ovation Reve E-3](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/aa7e901cf9e940f6487274c9069a7b3826254433/firmware/V1.3.03.zip)
 - Improved low-end dimming performance
 
 [V1.3.0 - Ovation Reve E-3](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/42bd5332d1d066994851a3fef31c50e9628e5552/firmware/V1.3.0_06-03-24.zip)
 - Improved low-end dimming performance
+
+*Please Note: Software versioning standards have changed. Formerly, software versions corresponded to date of release, as written below. Software versions are now ordered numerically, as written above.*
 
 [V1.230212 - Ovation Reve E-3](https://github.com/Chauvet-Pro/OVATIONREVEE3/blob/42bd5332d1d066994851a3fef31c50e9628e5552/firmware/V1.230112.zip)
 - Opened up usability with onAir Producer
